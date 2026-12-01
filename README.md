@@ -21,11 +21,11 @@
 
 ## 🧑‍💻 Sobre mim
 
-🎓 Estudante de **Segurança da Informação na FATEC**
+- Estudante de **Segurança da Informação na FATEC**
 
-💻 Técnico em **Análise e Desenvolvimento de Sistemas pelo SENAI**
+- Técnico em **Análise e Desenvolvimento de Sistemas pelo SENAI**
 
-🔐 Atualmente direcionando meus estudos para **Cybersecurity**, com interesse em segurança ofensiva, Pentest, Linux e redes.
+- Atualmente direcionando meus estudos para **Cybersecurity**, com interesse em segurança ofensiva, Pentest, Linux e redes.
 
 Minha base em desenvolvimento de software me permite compreender aplicações, APIs, bancos de dados e diferentes tecnologias utilizadas no desenvolvimento de sistemas. Atualmente, busco aplicar essa base no estudo de segurança da informação e desenvolver projetos práticos na área.
 
@@ -35,13 +35,13 @@ Estou constantemente buscando novos conhecimentos e oportunidades para evoluir p
 
 Atualmente estou estudando e desenvolvendo conhecimentos em:
 
-* 🐧 Linux e Kali Linux
-* 🌐 Redes de computadores e TCP/IP
-* 🔎 Fundamentos de segurança da informação
-* 🛡️ Segurança de aplicações web
-* 🎯 Segurança ofensiva e Pentest
-* 🔐 Autenticação e segurança de aplicações
-* 🧪 Laboratórios e ambientes de estudo controlados
+* Linux e Kali Linux
+* Redes de computadores e TCP/IP
+* Fundamentos de segurança da informação
+* Segurança de aplicações web
+* Segurança ofensiva e Pentest
+* Autenticação e segurança de aplicações
+* Laboratórios e ambientes de estudo controlados
 
 > Meu objetivo é transformar conhecimento teórico em prática por meio de laboratórios, projetos e desafios de segurança.
 
@@ -88,28 +88,25 @@ Atualmente estou estudando e desenvolvendo conhecimentos em:
 
 > *O projeto que nasceu de um TCC.*
 
-A Valorix (anteriormente Recoopera) surgiu como projeto de conclusão de curso no SENAI e ganhou vida própria: dois sócios decidiram não deixar a ideia morrer e hoje trabalhamos para levá-la a nível nacional.
-A plataforma centraliza informações de compradores de materiais recicláveis em um único lugar, ajudando cooperativas de reciclagem a fechar melhores negócios com parceiros bem-avaliados. 
-Além disso, disponibiliza dashboards e dados estratégicos para que as cooperativas tomem decisões com mais inteligência, porque sustentabilidade também precisa ser rentável.
+  A Valorix (anteriormente Recoopera) surgiu como projeto de conclusão de curso no SENAI e ganhou vida própria: dois sócios decidiram não deixar a ideia morrer e hoje trabalhamos para levá-la a nível nacional.
+  A plataforma centraliza informações de compradores de materiais recicláveis em um único lugar, ajudando cooperativas de reciclagem a fechar melhores negócios com parceiros bem-avaliados. 
+  Além disso, disponibiliza dashboards e dados estratégicos para que as cooperativas tomem decisões com mais inteligência, porque sustentabilidade também precisa ser rentável.
+  <p>
+    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+    <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white">
+    <img src="https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white">
+  </p>
 
-### 🛠️ Tecnologias
+  ### 👨‍💻 Minha contribuição
 
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white">
-  <img src="https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white">
-</p>
+  No desenvolvimento do Valorix, fui responsável pela **área de compradores** e de **anunciantes**, atuando tanto no frontend quanto no backend da aplicação.
 
-### 👨‍💻 Minha contribuição
-
-No desenvolvimento do Valorix, fui responsável pela **área de compradores**, atuando tanto no frontend quanto no backend da aplicação.
-
-* Desenvolvimento das interfaces e funcionalidades destinadas aos compradores;
-* Implementação da lógica de negócio relacionada aos compradores;
-* Desenvolvimento e integração das funcionalidades do frontend com o backend;
-* Modelagem e acesso aos dados utilizando **Prisma**;
-* Desenvolvimento utilizando **TypeScript**;
-* Integração entre as diferentes partes da aplicação.
+  * Desenvolvimento das interfaces e funcionalidades destinadas aos compradores;
+  * Implementação da lógica de negócio relacionada aos compradores;
+  * Desenvolvimento e integração das funcionalidades do frontend com o backend;
+  * Modelagem e acesso aos dados utilizando **Prisma**;
+  * Desenvolvimento utilizando **TypeScript**;
+  * Integração entre as diferentes partes da aplicação.
 
 ## 🎓 Formação
 
